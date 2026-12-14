@@ -1,5 +1,12 @@
 # ServerGuard IoT 🌡️💡
 
+## Projeto Feito no Senai no 1t de DEV com o Grupo: 
+- Gustavo pinheiro
+- Renato
+- Jeferson
+- Eduardo
+- Guilherme Hideki
+  
 ### Sistema inteligente de monitoramento de ambiente para salas de servidores utilizando ESP32-S3 e Internet das Coisas (IoT).
 
 ## 📌 Sobre o projeto
